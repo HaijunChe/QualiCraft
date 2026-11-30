@@ -1,0 +1,316 @@
+{
+  "contract": "qt-coded-transcript-v1",
+  "project_id": "8b290d3b122056918b79c4b671f2e643",
+  "project_name": "Bologna English teaching example",
+  "schema_version": 5,
+  "include_memos": false,
+  "role_labels": "theme-category-code",
+  "scope": "selected",
+  "documents": [
+    {
+      "id": "8c17e627c7d85f7c8967047bfa92531b",
+      "name": "interview02-english-excerpts.txt",
+      "text": "So, moving on to the method, we worked on the printed text — on two printed editions, let us say.\n\nSometimes there are errors that need to be corrected in the Latin text, or things that are not understood. Sometimes there are gaps because something was lost during printing, in the passage from manuscript to print, and so the text has to be critically restored with the help of two printed editions.\n\nThis is [something new] compared with when I began this kind of research. Fifteen years ago I would of course have had to go to the library. Now one edition has been digitised by Google Books, while for the 1502 edition we used the digitised print from the Bavarian State Library in Munich, which is an exceptional repository of early printed books. Seventy per cent of what we look for among incunabula, late-fifteenth-century printed books and sixteenth-century editions can be found there.",
+      "sha256": "be1817ce96cd101e2ecf98b1bdcb6cdd257b98251deb502633d002e00913e46a",
+      "key": "D1",
+      "annotations": [
+        {
+          "id": "3f029191a6885f0e9fdef6174d572dff",
+          "document_id": "8c17e627c7d85f7c8967047bfa92531b",
+          "code_id": "177098f805974bae8e589c1cb2fae553",
+          "start": 0,
+          "end": 97,
+          "quote": "So, moving on to the method, we worked on the printed text — on two printed editions, let us say.",
+          "source": "manual",
+          "created_at": "2026-10-20T00:00:00+00:00",
+          "key": "A1",
+          "path": [
+            {
+              "id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "name": "materials",
+              "parent_id": null,
+              "role": "Theme"
+            },
+            {
+              "id": "d050cb3e46234516980d0f5f4371b06d",
+              "name": "ancient manuscripts and early printed books",
+              "parent_id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "role": "Category"
+            },
+            {
+              "id": "177098f805974bae8e589c1cb2fae553",
+              "name": "printed books and manuscripts from the Renaissance",
+              "parent_id": "d050cb3e46234516980d0f5f4371b06d",
+              "role": "Code"
+            }
+          ],
+          "label": "materials > ancient manuscripts and early printed books > printed books and manuscripts from the Renaissance"
+        },
+        {
+          "id": "9ebf2d198c4b5376b175ec0e8a4af023",
+          "document_id": "8c17e627c7d85f7c8967047bfa92531b",
+          "code_id": "6cb80dbc23ce489e8da9428666efe6a0",
+          "start": 99,
+          "end": 400,
+          "quote": "Sometimes there are errors that need to be corrected in the Latin text, or things that are not understood. Sometimes there are gaps because something was lost during printing, in the passage from manuscript to print, and so the text has to be critically restored with the help of two printed editions.",
+          "source": "manual",
+          "created_at": "2026-10-20T00:00:00+00:00",
+          "key": "A2",
+          "path": [
+            {
+              "id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "name": "materials",
+              "parent_id": null,
+              "role": "Theme"
+            },
+            {
+              "id": "30454c19415f4a30bc9ab37f239d4772",
+              "name": "publications, modern and contemporary",
+              "parent_id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "role": "Category"
+            },
+            {
+              "id": "d891e2cd03d74e4dbccc2a0e4cd3f166",
+              "name": "publications stemming from the project",
+              "parent_id": "30454c19415f4a30bc9ab37f239d4772",
+              "role": "Category"
+            },
+            {
+              "id": "b95fdda438334f4999f49d057c4fe253",
+              "name": "critical editions",
+              "parent_id": "d891e2cd03d74e4dbccc2a0e4cd3f166",
+              "role": "Category"
+            },
+            {
+              "id": "a0a17dcb28b740fabdaefd58d9b6584c",
+              "name": "structure of a critical edition",
+              "parent_id": "b95fdda438334f4999f49d057c4fe253",
+              "role": "Category"
+            },
+            {
+              "id": "6cb80dbc23ce489e8da9428666efe6a0",
+              "name": "critically-reconstructed text",
+              "parent_id": "a0a17dcb28b740fabdaefd58d9b6584c",
+              "role": "Code"
+            }
+          ],
+          "label": "materials > publications, modern and contemporary > publications stemming from the project > critical editions > structure of a critical edition > critically-reconstructed text"
+        },
+        {
+          "id": "385e5468906559869404264689236561",
+          "document_id": "8c17e627c7d85f7c8967047bfa92531b",
+          "code_id": "72b86059824e4ed5973875f0ee7ddff3",
+          "start": 402,
+          "end": 894,
+          "quote": "This is [something new] compared with when I began this kind of research. Fifteen years ago I would of course have had to go to the library. Now one edition has been digitised by Google Books, while for the 1502 edition we used the digitised print from the Bavarian State Library in Munich, which is an exceptional repository of early printed books. Seventy per cent of what we look for among incunabula, late-fifteenth-century printed books and sixteenth-century editions can be found there.",
+          "source": "manual",
+          "created_at": "2026-10-20T00:00:00+00:00",
+          "key": "A3",
+          "path": [
+            {
+              "id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "name": "materials",
+              "parent_id": null,
+              "role": "Theme"
+            },
+            {
+              "id": "02554c7f12a94e4caa0807a6b75d4b82",
+              "name": "digital representations of cultural objects",
+              "parent_id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "role": "Category"
+            },
+            {
+              "id": "d7e4832a27f2406d9588a625c7dc8628",
+              "name": "pros of using facsimiles and photographs",
+              "parent_id": "02554c7f12a94e4caa0807a6b75d4b82",
+              "role": "Category"
+            },
+            {
+              "id": "72b86059824e4ed5973875f0ee7ddff3",
+              "name": "digitisation has changed the way of working on the documents",
+              "parent_id": "d7e4832a27f2406d9588a625c7dc8628",
+              "role": "Code"
+            }
+          ],
+          "label": "materials > digital representations of cultural objects > pros of using facsimiles and photographs > digitisation has changed the way of working on the documents"
+        },
+        {
+          "id": "d5f381bc1f1c55bf8ce2f107b6b6db8b",
+          "document_id": "8c17e627c7d85f7c8967047bfa92531b",
+          "code_id": "d4c270067e624bffa0a810150cedf6be",
+          "start": 559,
+          "end": 593,
+          "quote": "has been digitised by Google Books",
+          "source": "manual",
+          "created_at": "2026-10-20T00:00:00+00:00",
+          "key": "A4",
+          "path": [
+            {
+              "id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "name": "materials",
+              "parent_id": null,
+              "role": "Theme"
+            },
+            {
+              "id": "dc99ba15739c4dc881d7a9e5fc702c33",
+              "name": "catalogues and other search tools",
+              "parent_id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "role": "Category"
+            },
+            {
+              "id": "6565db6f92624cc6815999c3cb959fab",
+              "name": "general-purpose used",
+              "parent_id": "dc99ba15739c4dc881d7a9e5fc702c33",
+              "role": "Category"
+            },
+            {
+              "id": "d4c270067e624bffa0a810150cedf6be",
+              "name": "Google Books",
+              "parent_id": "6565db6f92624cc6815999c3cb959fab",
+              "role": "Code"
+            }
+          ],
+          "label": "materials > catalogues and other search tools > general-purpose used > Google Books"
+        },
+        {
+          "id": "77172b4bb4fd5133919a1a10fab058e3",
+          "document_id": "8c17e627c7d85f7c8967047bfa92531b",
+          "code_id": "7fbd8d367fc142c5a1ce2e76ad57c634",
+          "start": 601,
+          "end": 894,
+          "quote": "for the 1502 edition we used the digitised print from the Bavarian State Library in Munich, which is an exceptional repository of early printed books. Seventy per cent of what we look for among incunabula, late-fifteenth-century printed books and sixteenth-century editions can be found there.",
+          "source": "manual",
+          "created_at": "2026-10-20T00:00:00+00:00",
+          "key": "A5",
+          "path": [
+            {
+              "id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "name": "materials",
+              "parent_id": null,
+              "role": "Theme"
+            },
+            {
+              "id": "dc99ba15739c4dc881d7a9e5fc702c33",
+              "name": "catalogues and other search tools",
+              "parent_id": "b9fe6efc1e1348dd9f4b21a1bdb2ecf8",
+              "role": "Category"
+            },
+            {
+              "id": "bd6be074fd794cbdb514e48236603270",
+              "name": "subject-specific used",
+              "parent_id": "dc99ba15739c4dc881d7a9e5fc702c33",
+              "role": "Category"
+            },
+            {
+              "id": "7fbd8d367fc142c5a1ce2e76ad57c634",
+              "name": "Munich Staats Bibliotek",
+              "parent_id": "bd6be074fd794cbdb514e48236603270",
+              "role": "Code"
+            }
+          ],
+          "label": "materials > catalogues and other search tools > subject-specific used > Munich Staats Bibliotek"
+        }
+      ],
+      "blocks": [
+        {
+          "number": 1,
+          "start": 0,
+          "end": 99,
+          "tokens": [
+            {
+              "start": 0,
+              "end": 97,
+              "text": "So, moving on to the method, we worked on the printed text — on two printed editions, let us say.",
+              "keys": [
+                "A1"
+              ]
+            },
+            {
+              "start": 97,
+              "end": 99,
+              "text": "\n\n",
+              "keys": []
+            }
+          ],
+          "keys": [
+            "A1"
+          ]
+        },
+        {
+          "number": 2,
+          "start": 99,
+          "end": 402,
+          "tokens": [
+            {
+              "start": 99,
+              "end": 400,
+              "text": "Sometimes there are errors that need to be corrected in the Latin text, or things that are not understood. Sometimes there are gaps because something was lost during printing, in the passage from manuscript to print, and so the text has to be critically restored with the help of two printed editions.",
+              "keys": [
+                "A2"
+              ]
+            },
+            {
+              "start": 400,
+              "end": 402,
+              "text": "\n\n",
+              "keys": []
+            }
+          ],
+          "keys": [
+            "A2"
+          ]
+        },
+        {
+          "number": 3,
+          "start": 402,
+          "end": 894,
+          "tokens": [
+            {
+              "start": 402,
+              "end": 559,
+              "text": "This is [something new] compared with when I began this kind of research. Fifteen years ago I would of course have had to go to the library. Now one edition ",
+              "keys": [
+                "A3"
+              ]
+            },
+            {
+              "start": 559,
+              "end": 593,
+              "text": "has been digitised by Google Books",
+              "keys": [
+                "A3",
+                "A4"
+              ]
+            },
+            {
+              "start": 593,
+              "end": 601,
+              "text": ", while ",
+              "keys": [
+                "A3"
+              ]
+            },
+            {
+              "start": 601,
+              "end": 894,
+              "text": "for the 1502 edition we used the digitised print from the Bavarian State Library in Munich, which is an exceptional repository of early printed books. Seventy per cent of what we look for among incunabula, late-fifteenth-century printed books and sixteenth-century editions can be found there.",
+              "keys": [
+                "A3",
+                "A5"
+              ]
+            }
+          ],
+          "keys": [
+            "A3",
+            "A4",
+            "A5"
+          ]
+        }
+      ]
+    }
+  ],
+  "association_count": 5,
+  "range_count": 5,
+  "version": "fb9e9134b5b8738ebf57f0e37474ecebebb653eddc4d283db69adc9e92ddfbb0",
+  "generated_at": "2026-10-20T20:56:15.650054+00:00"
+}
